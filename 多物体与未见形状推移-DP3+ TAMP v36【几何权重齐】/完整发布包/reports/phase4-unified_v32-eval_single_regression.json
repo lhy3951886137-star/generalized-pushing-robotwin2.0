@@ -1,0 +1,1167 @@
+{
+  "phase": "complete",
+  "plan": {
+    "single-normal-T": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        79200000,
+        79200001,
+        79200002,
+        79200003,
+        79200004,
+        79200005,
+        79200006,
+        79200007,
+        79200008,
+        79200009,
+        79200010,
+        79200011,
+        79200012,
+        79200013,
+        79200014,
+        79200015
+      ],
+      "group": "core",
+      "shape": "T",
+      "samples": 80
+    },
+    "single-random-T": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88100000,
+        88100001,
+        88100002,
+        88100003,
+        88100004,
+        88100005,
+        88100006,
+        88100007,
+        88100008,
+        88100009,
+        88100010,
+        88100011,
+        88100012,
+        88100013,
+        88100014,
+        88100015,
+        88100016,
+        88100017,
+        88100018,
+        88100019,
+        88100020,
+        88100021,
+        88100022,
+        88100023
+      ],
+      "group": "core",
+      "shape": "T",
+      "samples": 84
+    },
+    "single-normal-L": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85801000,
+        85801001,
+        85801002,
+        85801003,
+        85801004,
+        85801005,
+        85801006,
+        85801007,
+        85801008,
+        85801009,
+        85801010,
+        85801011,
+        85801012,
+        85801013,
+        85801014,
+        85801015
+      ],
+      "group": "core",
+      "shape": "L",
+      "samples": 80
+    },
+    "single-random-L": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88101000,
+        88101001,
+        88101002,
+        88101003,
+        88101004,
+        88101005,
+        88101006,
+        88101007,
+        88101008,
+        88101009,
+        88101010,
+        88101011,
+        88101012,
+        88101013,
+        88101014,
+        88101015,
+        88101016,
+        88101017,
+        88101018,
+        88101019,
+        88101020,
+        88101021,
+        88101022,
+        88101023
+      ],
+      "group": "core",
+      "shape": "L",
+      "samples": 84
+    },
+    "single-normal-cross": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85802000,
+        85802001,
+        85802002,
+        85802003,
+        85802004,
+        85802005,
+        85802006,
+        85802007,
+        85802008,
+        85802009,
+        85802010,
+        85802011,
+        85802012,
+        85802013,
+        85802014,
+        85802015
+      ],
+      "group": "core",
+      "shape": "cross",
+      "samples": 80
+    },
+    "single-random-cross": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88102000,
+        88102001,
+        88102002,
+        88102003,
+        88102004,
+        88102005,
+        88102006,
+        88102007,
+        88102008,
+        88102009,
+        88102010,
+        88102011,
+        88102012,
+        88102013,
+        88102014,
+        88102015,
+        88102016,
+        88102017,
+        88102018,
+        88102019,
+        88102020,
+        88102021,
+        88102022,
+        88102023
+      ],
+      "group": "core",
+      "shape": "cross",
+      "samples": 84
+    },
+    "single-normal-rectangle": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85803000,
+        85803001,
+        85803002,
+        85803003,
+        85803004,
+        85803005,
+        85803006,
+        85803007,
+        85803008,
+        85803009,
+        85803010,
+        85803011,
+        85803012,
+        85803013,
+        85803014,
+        85803015
+      ],
+      "group": "core",
+      "shape": "rectangle",
+      "samples": 80
+    },
+    "single-random-rectangle": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88103000,
+        88103001,
+        88103002,
+        88103003,
+        88103004,
+        88103005,
+        88103006,
+        88103007,
+        88103008,
+        88103009,
+        88103010,
+        88103011,
+        88103012,
+        88103013,
+        88103014,
+        88103015,
+        88103016,
+        88103017,
+        88103018,
+        88103019,
+        88103020,
+        88103021,
+        88103022,
+        88103023
+      ],
+      "group": "core",
+      "shape": "rectangle",
+      "samples": 84
+    },
+    "single-normal-square": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85804000,
+        85804001,
+        85804002,
+        85804003,
+        85804004,
+        85804005,
+        85804006,
+        85804007,
+        85804008,
+        85804009,
+        85804010,
+        85804011,
+        85804012,
+        85804013,
+        85804014,
+        85804015
+      ],
+      "group": "core",
+      "shape": "square",
+      "samples": 80
+    },
+    "single-random-square": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88104000,
+        88104001,
+        88104002,
+        88104003,
+        88104004,
+        88104005,
+        88104006,
+        88104007,
+        88104008,
+        88104009,
+        88104010,
+        88104011,
+        88104012,
+        88104013,
+        88104014,
+        88104015,
+        88104016,
+        88104017,
+        88104018,
+        88104019,
+        88104020,
+        88104021,
+        88104022,
+        88104023
+      ],
+      "group": "core",
+      "shape": "square",
+      "samples": 84
+    },
+    "single-normal-triangle": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-triangle-fullrand-r3",
+        "G-multi-edge-r4a",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-triangle-fullrand-r3",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85805000,
+        85805001,
+        85805002,
+        85805003,
+        85805004,
+        85805005,
+        85805006,
+        85805007,
+        85805008,
+        85805009,
+        85805010,
+        85805011,
+        85805012,
+        85805013,
+        85805014,
+        85805015
+      ],
+      "group": "core",
+      "shape": "triangle",
+      "samples": 80
+    },
+    "single-random-triangle": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-triangle-fullrand-r3",
+        "G-multi-edge-r4a",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-triangle-fullrand-r3",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88105000,
+        88105001,
+        88105002,
+        88105003,
+        88105004,
+        88105005,
+        88105006,
+        88105007,
+        88105008,
+        88105009,
+        88105010,
+        88105011,
+        88105012,
+        88105013,
+        88105014,
+        88105015,
+        88105016,
+        88105017,
+        88105018,
+        88105019,
+        88105020,
+        88105021,
+        88105022,
+        88105023
+      ],
+      "group": "core",
+      "shape": "triangle",
+      "samples": 84
+    },
+    "single-normal-pentagon": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85806000,
+        85806001,
+        85806002,
+        85806003,
+        85806004,
+        85806005,
+        85806006,
+        85806007,
+        85806008,
+        85806009,
+        85806010,
+        85806011,
+        85806012,
+        85806013,
+        85806014,
+        85806015
+      ],
+      "group": "core",
+      "shape": "pentagon",
+      "samples": 80
+    },
+    "single-random-pentagon": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88106000,
+        88106001,
+        88106002,
+        88106003,
+        88106004,
+        88106005,
+        88106006,
+        88106007,
+        88106008,
+        88106009,
+        88106010,
+        88106011,
+        88106012,
+        88106013,
+        88106014,
+        88106015,
+        88106016,
+        88106017,
+        88106018,
+        88106019,
+        88106020,
+        88106021,
+        88106022,
+        88106023
+      ],
+      "group": "core",
+      "shape": "pentagon",
+      "samples": 84
+    },
+    "single-normal-trapezoid": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85807000,
+        85807001,
+        85807002,
+        85807003,
+        85807004,
+        85807005,
+        85807006,
+        85807007,
+        85807008,
+        85807009,
+        85807010,
+        85807011,
+        85807012,
+        85807013,
+        85807014,
+        85807015
+      ],
+      "group": "held-out",
+      "shape": "trapezoid",
+      "samples": 80
+    },
+    "single-random-trapezoid": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88107000,
+        88107001,
+        88107002,
+        88107003,
+        88107004,
+        88107005,
+        88107006,
+        88107007,
+        88107008,
+        88107009,
+        88107010,
+        88107011,
+        88107012,
+        88107013,
+        88107014,
+        88107015,
+        88107016,
+        88107017,
+        88107018,
+        88107019,
+        88107020,
+        88107021,
+        88107022,
+        88107023
+      ],
+      "group": "held-out",
+      "shape": "trapezoid",
+      "samples": 84
+    },
+    "single-normal-hexagon": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85808000,
+        85808001,
+        85808002,
+        85808003,
+        85808004,
+        85808005,
+        85808006,
+        85808007,
+        85808008,
+        85808009,
+        85808010,
+        85808011,
+        85808012,
+        85808013,
+        85808014,
+        85808015
+      ],
+      "group": "held-out",
+      "shape": "hexagon",
+      "samples": 80
+    },
+    "single-random-hexagon": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88108000,
+        88108001,
+        88108002,
+        88108003,
+        88108004,
+        88108005,
+        88108006,
+        88108007,
+        88108008,
+        88108009,
+        88108010,
+        88108011,
+        88108012,
+        88108013,
+        88108014,
+        88108015,
+        88108016,
+        88108017,
+        88108018,
+        88108019,
+        88108020,
+        88108021,
+        88108022,
+        88108023
+      ],
+      "group": "held-out",
+      "shape": "hexagon",
+      "samples": 84
+    },
+    "single-normal-asymmetric": {
+      "kind": "single",
+      "mode": "normal",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        85809000,
+        85809001,
+        85809002,
+        85809003,
+        85809004,
+        85809005,
+        85809006,
+        85809007,
+        85809008,
+        85809009,
+        85809010,
+        85809011,
+        85809012,
+        85809013,
+        85809014,
+        85809015
+      ],
+      "group": "held-out",
+      "shape": "asymmetric",
+      "samples": 80
+    },
+    "single-random-asymmetric": {
+      "kind": "single",
+      "mode": "random",
+      "policy": [
+        "G-fullrand-clean-r2",
+        "G-fullrand-clean",
+        "G-merged-r1",
+        "G-v3-r0",
+        "G-v4-r0",
+        "G-v4-r1"
+      ],
+      "seeds": [
+        88109000,
+        88109001,
+        88109002,
+        88109003,
+        88109004,
+        88109005,
+        88109006,
+        88109007,
+        88109008,
+        88109009,
+        88109010,
+        88109011,
+        88109012,
+        88109013,
+        88109014,
+        88109015,
+        88109016,
+        88109017,
+        88109018,
+        88109019,
+        88109020,
+        88109021,
+        88109022,
+        88109023
+      ],
+      "group": "held-out",
+      "shape": "asymmetric",
+      "samples": 84
+    }
+  },
+  "results": {
+    "single-normal-T": {
+      "episodes": 16,
+      "successes": 12,
+      "rate": 0.75,
+      "statuses": {
+        "success": 12,
+        "time_limit": 4
+      },
+      "errors": 0,
+      "shape_counts": {
+        "T": 16
+      },
+      "failed_seeds": [
+        79200000,
+        79200005,
+        79200008,
+        79200014
+      ],
+      "mean_replans": 9.25
+    },
+    "single-random-T": {
+      "episodes": 24,
+      "successes": 23,
+      "rate": 0.9583333333333334,
+      "statuses": {
+        "success": 23,
+        "time_limit": 1
+      },
+      "errors": 0,
+      "shape_counts": {
+        "T": 24
+      },
+      "failed_seeds": [
+        88100005
+      ],
+      "mean_replans": 17.125
+    },
+    "single-normal-L": {
+      "episodes": 16,
+      "successes": 14,
+      "rate": 0.875,
+      "statuses": {
+        "success": 14,
+        "time_limit": 2
+      },
+      "errors": 0,
+      "shape_counts": {
+        "L": 16
+      },
+      "failed_seeds": [
+        85801008,
+        85801013
+      ],
+      "mean_replans": 12.25
+    },
+    "single-random-L": {
+      "episodes": 24,
+      "successes": 23,
+      "rate": 0.9583333333333334,
+      "statuses": {
+        "success": 23,
+        "tracking_failure": 1
+      },
+      "errors": 0,
+      "shape_counts": {
+        "L": 24
+      },
+      "failed_seeds": [
+        88101003
+      ],
+      "mean_replans": 17.541666666666668
+    },
+    "single-normal-cross": {
+      "episodes": 16,
+      "successes": 13,
+      "rate": 0.8125,
+      "statuses": {
+        "success": 13,
+        "tracking_failure": 1,
+        "time_limit": 2
+      },
+      "errors": 0,
+      "shape_counts": {
+        "cross": 16
+      },
+      "failed_seeds": [
+        85802001,
+        85802005,
+        85802015
+      ],
+      "mean_replans": 8.25
+    },
+    "single-random-cross": {
+      "episodes": 24,
+      "successes": 23,
+      "rate": 0.9583333333333334,
+      "statuses": {
+        "success": 23,
+        "time_limit": 1
+      },
+      "errors": 0,
+      "shape_counts": {
+        "cross": 24
+      },
+      "failed_seeds": [
+        88102020
+      ],
+      "mean_replans": 11.75
+    },
+    "single-normal-rectangle": {
+      "episodes": 16,
+      "successes": 13,
+      "rate": 0.8125,
+      "statuses": {
+        "success": 13,
+        "time_limit": 3
+      },
+      "errors": 0,
+      "shape_counts": {
+        "rectangle": 16
+      },
+      "failed_seeds": [
+        85803002,
+        85803004,
+        85803015
+      ],
+      "mean_replans": 9.125
+    },
+    "single-random-rectangle": {
+      "episodes": 24,
+      "successes": 24,
+      "rate": 1.0,
+      "statuses": {
+        "success": 24
+      },
+      "errors": 0,
+      "shape_counts": {
+        "rectangle": 24
+      },
+      "failed_seeds": [],
+      "mean_replans": 12.041666666666666
+    },
+    "single-normal-square": {
+      "episodes": 16,
+      "successes": 15,
+      "rate": 0.9375,
+      "statuses": {
+        "success": 15,
+        "time_limit": 1
+      },
+      "errors": 0,
+      "shape_counts": {
+        "square": 16
+      },
+      "failed_seeds": [
+        85804005
+      ],
+      "mean_replans": 8.0625
+    },
+    "single-random-square": {
+      "episodes": 24,
+      "successes": 24,
+      "rate": 1.0,
+      "statuses": {
+        "success": 24
+      },
+      "errors": 0,
+      "shape_counts": {
+        "square": 24
+      },
+      "failed_seeds": [],
+      "mean_replans": 9.666666666666666
+    },
+    "single-normal-triangle": {
+      "episodes": 16,
+      "successes": 13,
+      "rate": 0.8125,
+      "statuses": {
+        "success": 13,
+        "time_limit": 3
+      },
+      "errors": 0,
+      "shape_counts": {
+        "triangle": 16
+      },
+      "failed_seeds": [
+        85805001,
+        85805013,
+        85805014
+      ],
+      "mean_replans": 10.5
+    },
+    "single-random-triangle": {
+      "episodes": 24,
+      "successes": 21,
+      "rate": 0.875,
+      "statuses": {
+        "success": 21,
+        "time_limit": 3
+      },
+      "errors": 0,
+      "shape_counts": {
+        "triangle": 24
+      },
+      "failed_seeds": [
+        88105010,
+        88105012,
+        88105019
+      ],
+      "mean_replans": 24.666666666666668
+    },
+    "single-normal-pentagon": {
+      "episodes": 16,
+      "successes": 16,
+      "rate": 1.0,
+      "statuses": {
+        "success": 16
+      },
+      "errors": 0,
+      "shape_counts": {
+        "pentagon": 16
+      },
+      "failed_seeds": [],
+      "mean_replans": 8.25
+    },
+    "single-random-pentagon": {
+      "episodes": 24,
+      "successes": 20,
+      "rate": 0.8333333333333334,
+      "statuses": {
+        "success": 20,
+        "time_limit": 4
+      },
+      "errors": 0,
+      "shape_counts": {
+        "pentagon": 24
+      },
+      "failed_seeds": [
+        88106014,
+        88106015,
+        88106019,
+        88106022
+      ],
+      "mean_replans": 17.916666666666668
+    },
+    "single-normal-trapezoid": {
+      "episodes": 16,
+      "successes": 15,
+      "rate": 0.9375,
+      "statuses": {
+        "success": 15,
+        "time_limit": 1
+      },
+      "errors": 0,
+      "shape_counts": {
+        "trapezoid": 16
+      },
+      "failed_seeds": [
+        85807007
+      ],
+      "mean_replans": 8.75
+    },
+    "single-random-trapezoid": {
+      "episodes": 24,
+      "successes": 21,
+      "rate": 0.875,
+      "statuses": {
+        "success": 21,
+        "time_limit": 3
+      },
+      "errors": 0,
+      "shape_counts": {
+        "trapezoid": 24
+      },
+      "failed_seeds": [
+        88107003,
+        88107015,
+        88107022
+      ],
+      "mean_replans": 17.75
+    },
+    "single-normal-hexagon": {
+      "episodes": 16,
+      "successes": 16,
+      "rate": 1.0,
+      "statuses": {
+        "success": 16
+      },
+      "errors": 0,
+      "shape_counts": {
+        "hexagon": 16
+      },
+      "failed_seeds": [],
+      "mean_replans": 7.25
+    },
+    "single-random-hexagon": {
+      "episodes": 24,
+      "successes": 21,
+      "rate": 0.875,
+      "statuses": {
+        "success": 21,
+        "time_limit": 3
+      },
+      "errors": 0,
+      "shape_counts": {
+        "hexagon": 24
+      },
+      "failed_seeds": [
+        88108000,
+        88108006,
+        88108023
+      ],
+      "mean_replans": 17.75
+    },
+    "single-normal-asymmetric": {
+      "episodes": 16,
+      "successes": 13,
+      "rate": 0.8125,
+      "statuses": {
+        "success": 13,
+        "time_limit": 3
+      },
+      "errors": 0,
+      "shape_counts": {
+        "asymmetric": 16
+      },
+      "failed_seeds": [
+        85809000,
+        85809006,
+        85809012
+      ],
+      "mean_replans": 10.75
+    },
+    "single-random-asymmetric": {
+      "episodes": 24,
+      "successes": 23,
+      "rate": 0.9583333333333334,
+      "statuses": {
+        "success": 23,
+        "time_limit": 1
+      },
+      "errors": 0,
+      "shape_counts": {
+        "asymmetric": 24
+      },
+      "failed_seeds": [
+        88109022
+      ],
+      "mean_replans": 18.791666666666668
+    }
+  },
+  "weights": {
+    "G-fullrand-clean-r2": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/policies/G-fullrand-clean-r2/best.pt",
+      "sha256": "e7fe5dfa0c532e1eedcc470dbd7367d80388804f8e1705ac250750d1416e4ba1",
+      "bytes": 82498134
+    },
+    "G-fullrand-clean": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/policies/G-fullrand-clean/best.pt",
+      "sha256": "79dc2e3ffd5d7e71c0f8a8540134617510a63b35244453bae1c8d2c3b2143e80",
+      "bytes": 82498134
+    },
+    "G-merged-r1": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/policies/G-merged-r1/best.pt",
+      "sha256": "bcb6789688f201961398dc1e75f09b79a46cedb907dcc35483f46af3e6d5b2de",
+      "bytes": 82496406
+    },
+    "G-v3-r0": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/policies/G-v3-r0/best.pt",
+      "sha256": "f941066dcbb71b697980355f18c7792e780face05b6ce6719411ce68e0e22f6f",
+      "bytes": 138212254
+    },
+    "G-v4-r0": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/policies/G-v4-r0/best.pt",
+      "sha256": "9beb663061173533cd10317f88e29b72cbc311d0336a51bbc8e1731ce6b5c33d",
+      "bytes": 82496790
+    },
+    "G-v4-r1": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/policies/G-v4-r1/best.pt",
+      "sha256": "5fa2f40e117d5a3c68684aee28772278a449ee1a77812d16c1cac2a605a4b132",
+      "bytes": 82496854
+    },
+    "G-triangle-fullrand-r3": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/policies/G-triangle-fullrand-r3/best.pt",
+      "sha256": "8b97dd1e5f8a2ea9377b62efeb6e03809258e628a7c50b2ba6ffe844cd1933b8",
+      "bytes": 82494806
+    },
+    "G-multi-edge-r4a": {
+      "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase2-20261201/policies/G-multi-edge-r4a/best.pt",
+      "sha256": "b5128bb3a93aa4c144ac7b8ae9a926c04c4863c9315a1bb3ce4bff7884fe622a",
+      "bytes": 82498134
+    }
+  },
+  "audited_datasets": [
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-polish.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-v4-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-T-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-pentagon-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-square-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-L.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-T.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-cross.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-endgame-94.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-pentagon.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-rectangle.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-square.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-triangle.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-r2-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/triangle-fullrand-r3-successful.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase2-20261201/data/wide-edge-r4-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase3b-20261202/data/bystander-r5-successonly.npz"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "step": 3000,
+  "cells": {
+    "triangle/demonstration/coarse": {
+      "states": 125,
+      "flow_loss": 0.4472445547580719,
+      "modal_error_mm": 18.733118379592895,
+      "best_of_samples_error_mm": 12.346149518966675
+    },
+    "triangle/demonstration/fine": {
+      "states": 134,
+      "flow_loss": 0.6780600547790527,
+      "modal_error_mm": 10.596489288357656,
+      "best_of_samples_error_mm": 6.89131030379169
+    },
+    "triangle/on-policy/coarse": {
+      "states": 64,
+      "flow_loss": 0.587957501411438,
+      "modal_error_mm": 21.251129634678364,
+      "best_of_samples_error_mm": 14.996584735810757
+    },
+    "triangle/on-policy/fine": {
+      "states": 83,
+      "flow_loss": 1.0452954769134521,
+      "modal_error_mm": 14.114660270960934,
+      "best_of_samples_error_mm": 10.535149263330252
+    },
+    "triangle/full-random/coarse": {
+      "states": 240,
+      "flow_loss": 0.4198666512966156,
+      "modal_error_mm": 20.628690386811893,
+      "best_of_samples_error_mm": 13.00910542656978
+    },
+    "triangle/full-random/fine": {
+      "states": 256,
+      "flow_loss": 1.1016290187835693,
+      "modal_error_mm": 15.060176200408023,
+      "best_of_samples_error_mm": 10.48046544357203
+    }
+  },
+  "selection_mm": 16.035990272089744,
+  "coarse_modal_mm": 20.204312800361052,
+  "fine_modal_mm": 13.257108586575539,
+  "scope": "offline distance to teacher prefix on held-out episodes; not closed-loop success"
+}

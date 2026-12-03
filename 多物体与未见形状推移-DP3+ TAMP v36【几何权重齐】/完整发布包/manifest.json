@@ -1,0 +1,149 @@
+{
+  "package": "push-t-multi-tamp-v36-release",
+  "recommended_controller": "unified_v36",
+  "unit_tests_verified": "243/243 passed (0 failures, 0 errors)",
+  "benchmarks_v36": {
+    "normal_multi_object_176": "163/176 (92.6%)",
+    "random_dev_96": "91/96 (94.8%)",
+    "sealed_blind_unrestricted_n2_60": "55/60 (91.7%)",
+    "final_blind_total_116": "102/116 (87.9%)",
+    "grand_total_multi_object_388": "356/388 (91.8%)",
+    "single_object_random_regression_240": "223/240 (92.9%)",
+    "simulation_errors": 0
+  },
+  "ensembles": {
+    "policy": [
+      "G-fullrand-clean-r2",
+      "G-fullrand-clean",
+      "G-merged-r1",
+      "G-v3-r0",
+      "G-v4-r0",
+      "G-v4-r1"
+    ],
+    "edge_policy": [
+      "G-multi-edge-r4a",
+      "G-multi-edge-r4b",
+      "G-fullrand-clean-r2",
+      "G-merged-r1",
+      "G-v4-r0",
+      "G-v4-r1"
+    ],
+    "triangle_policy": [
+      "G-triangle-fullrand-r3",
+      "G-multi-edge-r4a",
+      "G-merged-r1",
+      "G-v3-r0",
+      "G-triangle-fullrand-r3",
+      "G-v4-r1"
+    ],
+    "bystander_policy": [
+      "G-bystander-r6a",
+      "G-bystander-r6b",
+      "G-bystander-r5b",
+      "G-multi-edge-r4a",
+      "G-fullrand-clean-r2",
+      "G-merged-r1"
+    ]
+  },
+  "included_weights": {
+    "G-fullrand-clean-r2": {
+      "relative_path": "policies/G-fullrand-clean-r2/best.pt",
+      "bytes": 82498134,
+      "sha256": "e7fe5dfa0c532e1eedcc470dbd7367d80388804f8e1705ac250750d1416e4ba1",
+      "verified_against_report": true
+    },
+    "G-fullrand-clean": {
+      "relative_path": "policies/G-fullrand-clean/best.pt",
+      "bytes": 82498134,
+      "sha256": "79dc2e3ffd5d7e71c0f8a8540134617510a63b35244453bae1c8d2c3b2143e80",
+      "verified_against_report": true
+    },
+    "G-merged-r1": {
+      "relative_path": "policies/G-merged-r1/best.pt",
+      "bytes": 82496406,
+      "sha256": "bcb6789688f201961398dc1e75f09b79a46cedb907dcc35483f46af3e6d5b2de",
+      "verified_against_report": true
+    },
+    "G-v3-r0": {
+      "relative_path": "policies/G-v3-r0/best.pt",
+      "bytes": 138212254,
+      "sha256": "f941066dcbb71b697980355f18c7792e780face05b6ce6719411ce68e0e22f6f",
+      "verified_against_report": true
+    },
+    "G-v4-r0": {
+      "relative_path": "policies/G-v4-r0/best.pt",
+      "bytes": 82496790,
+      "sha256": "9beb663061173533cd10317f88e29b72cbc311d0336a51bbc8e1731ce6b5c33d",
+      "verified_against_report": true
+    },
+    "G-v4-r1": {
+      "relative_path": "policies/G-v4-r1/best.pt",
+      "bytes": 82496854,
+      "sha256": "5fa2f40e117d5a3c68684aee28772278a449ee1a77812d16c1cac2a605a4b132",
+      "verified_against_report": true
+    },
+    "G-multi-edge-r4a": {
+      "relative_path": "policies/G-multi-edge-r4a/best.pt",
+      "bytes": 82498134,
+      "sha256": "b5128bb3a93aa4c144ac7b8ae9a926c04c4863c9315a1bb3ce4bff7884fe622a",
+      "verified_against_report": true
+    },
+    "G-multi-edge-r4b": {
+      "relative_path": "policies/G-multi-edge-r4b/best.pt",
+      "bytes": 82498134,
+      "sha256": "fbc05d0627770c8be519dabc3c4db87f39c259f7b2366ef7aed5754ec62e2b6d",
+      "verified_against_report": true
+    },
+    "G-triangle-fullrand-r3": {
+      "relative_path": "policies/G-triangle-fullrand-r3/best.pt",
+      "bytes": 82494806,
+      "sha256": "8b97dd1e5f8a2ea9377b62efeb6e03809258e628a7c50b2ba6ffe844cd1933b8",
+      "verified_against_report": true
+    },
+    "G-bystander-r6a": {
+      "relative_path": "policies/G-bystander-r6a/best.pt",
+      "bytes": 82514710,
+      "sha256": "514764c0f93526765df2d1d7aa22f3d4289168ccea67ed0202163b1b2e8059d6",
+      "verified_against_report": true
+    },
+    "G-bystander-r6b": {
+      "relative_path": "policies/G-bystander-r6b/best.pt",
+      "bytes": 82514710,
+      "sha256": "a2cea0061cef33a6312161111365cc36f166165f2149493c3061affc377cfa14",
+      "verified_against_report": true
+    },
+    "G-bystander-r5b": {
+      "relative_path": "policies/G-bystander-r5b/best.pt",
+      "bytes": 82514582,
+      "sha256": "a8445ddc5a0bc0095a9c208d685881915ad43af92ec7a93ee3ca46df28620e9f",
+      "verified_against_report": true
+    },
+    "delta-4a": {
+      "relative_path": "policies/delta-4a/best.pt",
+      "bytes": 43708042,
+      "sha256": "9fe7b0e1a2eaca1408934afe8f8a6c46d98f0b874cc5c337715640e5fe7c2ba3",
+      "verified_against_report": true
+    }
+  },
+  "external_optional_weights": {
+    "base-4a": {
+      "required_only_for": "--shield-4a (PointWorld 4A safety shield; geometric-only mode does not need it)",
+      "a800_path": "/essfs100/home/yangzhenjie/pointworld-robotwin/checkpoints/large-droid+behavior/model-best.pt",
+      "bytes": 13038715866,
+      "sha256": "bb7a5b0d717b79363c75751531c2416b099b8fca28b2f799ff49ace7123af787"
+    }
+  },
+  "sealed_seed_manifest": {
+    "relative_path": "reports/unrestricted-two-object-seeds.json",
+    "sha256": "9daedf45a011010311e552ce5b58b9bbe82aeb9b9e2d80feec97a4d78086b6bd"
+  },
+  "source_files_count": 60,
+  "reports_included": [
+    "phase4-unified_v32-eval_single_regression.json",
+    "phase4-unified_v36-eval_final_blind.json",
+    "phase4-unified_v36-eval_normal.json",
+    "phase4-unified_v36-eval_random_dev.json",
+    "train-bystander-r6.json",
+    "unrestricted-two-object-seeds.json"
+  ]
+}

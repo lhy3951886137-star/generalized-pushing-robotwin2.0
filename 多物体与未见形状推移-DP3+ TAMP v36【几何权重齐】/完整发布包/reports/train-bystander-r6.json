@@ -1,0 +1,654 @@
+{
+  "phase": "complete",
+  "identity": {
+    "warm_starts": {
+      "G-bystander-r6a": {
+        "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase3b-20261202/policies/G-bystander-r5b/best.pt",
+        "sha256": "a8445ddc5a0bc0095a9c208d685881915ad43af92ec7a93ee3ca46df28620e9f",
+        "bytes": 82514582
+      },
+      "G-bystander-r6b": {
+        "path": "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase2-20261201/policies/G-multi-edge-r4a/best.pt",
+        "sha256": "b5128bb3a93aa4c144ac7b8ae9a926c04c4863c9315a1bb3ce4bff7884fe622a",
+        "bytes": 82498134
+      }
+    },
+    "replay_sha256": {
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-T.npz": "0e874bd65391f93d71e49e09722e05028483857030e222181a18259d94ab23c9",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-L.npz": "dea704c0d98f2fdc19ae57ddd06bcb2610db06b9e40db617518d9fca3f1d7453",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-cross.npz": "f9ac97c3ce0574e14a92af67276ee7b2cad4be601268fd85371aad3b55aeb118",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-rectangle.npz": "3c40e65cba91e170ca8737d245097d13b4d5b66672fc7e5b627f63c4eb1fdff4",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-square.npz": "1114141a492f928f26216683c37915a117792c309dc9865a2d8c40dd911f3087",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-triangle.npz": "ca7bf38bcd6e5f8f7c7eb986c007d30d4e461d10505b31141bca84a1e9283b52",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-pentagon.npz": "221d5f0a93341bf6540646b00b8b0c9c592b28326df0afe869d60703b29c1600",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-endgame-94.npz": "6d8b7825985fa240449e1b1f1e92a42d4d0229a17a84d7a158db2b54edec40b8",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-T-r1.npz": "3d469901fbdf683607debeaf2f0ee07106752d669d617292797b16e702a9d06d",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r1.npz": "5577e0cb381e66e0b86adc8e7d13155e6d8cbb02570932b74dfbb933ad79057d",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r2.npz": "c97880aa0836df5ce23726166e7527a528c2d02ebbd11ccf08f471680a9236a2",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r1.npz": "f77fa03fbf25c44dc925a56ae0cee1fd881d2475b4b9d5096b08f89cb57b2d7d",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r2.npz": "974fd06126884b1af0400fd5cd9720dc62603ee8e5bf97eebfdbfc9fe867856d",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r1.npz": "591b28bd4b6e532b1c7f28b2598d4b26bd1bcedf09927d1d51f4fd33eacd6df7",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r2.npz": "96b271172b4b845e2982ff99ab7dca33cb75cb6eb47e8330f729b78b2f2a3122",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-square-r1.npz": "0955b5477b77befae5ce3c6bd3807b0e5a27fdae60cc6d9b0524fd869046fe4d",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r1.npz": "5aca24d72b1190394183486b8e64a31f4dce8cdb58c317d7ee6146a6eae3b4d1",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r2.npz": "ba3d12043719a624d2ab928f8f6e13826379b66f950bd0fe605a8c73022a1263",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-pentagon-r1.npz": "9a4f340a6f16a8f635e1773e2b9aec0ddcece4d85c2a67066680569543a30085",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-polish.npz": "41d368f8ece7261392e875b4d283711c16f892d7858be5a24f131e0cb64766b5",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-v4-r1.npz": "bcde5b1a6ce747f829f779119829ca18728637d71bd12d012e69b856b1913a4a",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-successonly.npz": "e33905406f8455d92fdcb488ee1ee47ba4a1c0c1ce16391d7ac192b5a328feb2",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-r2-successonly.npz": "7e073b1f27524382a0c74c4613a79f27b6e9456eee489eb500ad3d5da88f5408",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/triangle-fullrand-r3-successful.npz": "5c57b560f3b5b0a1d15aceff61d5bb068109e41ae7f91e68e1dae93b8c0f9241",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase2-20261201/data/wide-edge-r4-successonly.npz": "61ded28184acdcc11c08a7c62ce852eebe568be0034155c540f8e3f05d2dafae",
+      "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase3b-20261202/data/bystander-r5-successonly.npz": "91672b4f0baa6c93acdd6754cfc5dc3e51ba676d1e70b212a2dd5ab386a0d80f"
+    },
+    "recipes": {
+      "G-bystander-r6a": {
+        "warm": "G-bystander-r5b",
+        "steps": 16000,
+        "lr": "9e-5",
+        "endgame": "1.65",
+        "edge": "1.40",
+        "bystander": "4.50",
+        "endpoint": "0.35",
+        "seed": 19101
+      },
+      "G-bystander-r6b": {
+        "warm": "G-multi-edge-r4a",
+        "steps": 20000,
+        "lr": "1.1e-4",
+        "endgame": "1.70",
+        "edge": "1.50",
+        "bystander": "6.00",
+        "endpoint": "0.40",
+        "seed": 19102
+      }
+    }
+  },
+  "replay": [
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-T.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-L.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-cross.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-rectangle.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-square.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-triangle.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-pentagon.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-endgame-94.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-T-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-square-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-pentagon-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-polish.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-v4-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-r2-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/triangle-fullrand-r3-successful.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase2-20261201/data/wide-edge-r4-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase3b-20261202/data/bystander-r5-successonly.npz"
+  ],
+  "audited_datasets": [
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-polish.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-G-v4-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-L-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-T-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-cross-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-pentagon-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-rectangle-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-square-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r1.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/dagger-triangle-r2.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-L.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-T.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-cross.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-endgame-94.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-pentagon.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-rectangle.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-square.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/demos-triangle.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-r2-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/fullrand-clean-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/dp3-dagger-v2-20261125/data/triangle-fullrand-r3-successful.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase2-20261201/data/wide-edge-r4-successonly.npz",
+    "/essfs100/home/yangzhenjie/pointworld-robotwin/multi-phase3b-20261202/data/bystander-r5-successonly.npz"
+  ],
+  "data_sha256": "5bd44e22291f3683ec6a948d2f1ca0014550f0f801e96eaa732084ead9faa696",
+  "training_best": {
+    "G-bystander-r6a": {
+      "step": 7000,
+      "bystander_modal_mm": 18.879893653735053,
+      "bystander_best_mm": 11.778352439869195,
+      "bystander_states": 256,
+      "cells": {
+        "T/demonstration/coarse": {
+          "states": 256,
+          "flow_loss": 0.28306734561920166,
+          "modal_error_mm": 15.86909910198301,
+          "best_of_samples_error_mm": 7.948161260923371
+        },
+        "T/demonstration/fine": {
+          "states": 256,
+          "flow_loss": 0.4311511814594269,
+          "modal_error_mm": 10.470539050729712,
+          "best_of_samples_error_mm": 5.26654133554257
+        },
+        "T/on-policy/coarse": {
+          "states": 126,
+          "flow_loss": 0.32424280047416687,
+          "modal_error_mm": 17.033891221833606,
+          "best_of_samples_error_mm": 9.72859778763756
+        },
+        "T/on-policy/fine": {
+          "states": 182,
+          "flow_loss": 0.7090677618980408,
+          "modal_error_mm": 14.371461585860004,
+          "best_of_samples_error_mm": 8.376965995918919
+        },
+        "T/full-random/coarse": {
+          "states": 177,
+          "flow_loss": 0.36074167490005493,
+          "modal_error_mm": 21.384332614429926,
+          "best_of_samples_error_mm": 11.792542458254065
+        },
+        "T/full-random/fine": {
+          "states": 156,
+          "flow_loss": 0.45570096373558044,
+          "modal_error_mm": 10.176661708368323,
+          "best_of_samples_error_mm": 5.41870038342686
+        },
+        "L/demonstration/coarse": {
+          "states": 143,
+          "flow_loss": 0.3762790560722351,
+          "modal_error_mm": 16.987061068728252,
+          "best_of_samples_error_mm": 10.725856920639119
+        },
+        "L/demonstration/fine": {
+          "states": 111,
+          "flow_loss": 0.5955520272254944,
+          "modal_error_mm": 10.159772125853074,
+          "best_of_samples_error_mm": 6.18633954951892
+        },
+        "L/on-policy/coarse": {
+          "states": 58,
+          "flow_loss": 0.32891592383384705,
+          "modal_error_mm": 17.890767816839546,
+          "best_of_samples_error_mm": 12.19796962162544
+        },
+        "L/on-policy/fine": {
+          "states": 74,
+          "flow_loss": 1.3973143100738525,
+          "modal_error_mm": 14.204874985624809,
+          "best_of_samples_error_mm": 9.634648624757254
+        },
+        "L/full-random/coarse": {
+          "states": 189,
+          "flow_loss": 0.3487972617149353,
+          "modal_error_mm": 19.59194876403405,
+          "best_of_samples_error_mm": 11.660383023282208
+        },
+        "L/full-random/fine": {
+          "states": 204,
+          "flow_loss": 1.1125651597976685,
+          "modal_error_mm": 14.533855420226852,
+          "best_of_samples_error_mm": 10.120316293894076
+        },
+        "cross/demonstration/coarse": {
+          "states": 61,
+          "flow_loss": 0.26797762513160706,
+          "modal_error_mm": 15.343324520548837,
+          "best_of_samples_error_mm": 7.374811133400339
+        },
+        "cross/demonstration/fine": {
+          "states": 119,
+          "flow_loss": 0.578930675983429,
+          "modal_error_mm": 11.924045244310083,
+          "best_of_samples_error_mm": 7.526679936452072
+        },
+        "cross/on-policy/coarse": {
+          "states": 34,
+          "flow_loss": 0.2632565200328827,
+          "modal_error_mm": 14.702219458187328,
+          "best_of_samples_error_mm": 8.712304599144879
+        },
+        "cross/on-policy/fine": {
+          "states": 66,
+          "flow_loss": 0.70451420545578,
+          "modal_error_mm": 18.42024219713428,
+          "best_of_samples_error_mm": 11.89094675840302
+        },
+        "cross/full-random/coarse": {
+          "states": 244,
+          "flow_loss": 0.28705042600631714,
+          "modal_error_mm": 17.869934358557718,
+          "best_of_samples_error_mm": 9.70956601202488
+        },
+        "cross/full-random/fine": {
+          "states": 256,
+          "flow_loss": 0.644389271736145,
+          "modal_error_mm": 13.402374860248528,
+          "best_of_samples_error_mm": 7.8050057227374054
+        },
+        "rectangle/demonstration/coarse": {
+          "states": 75,
+          "flow_loss": 0.26505035161972046,
+          "modal_error_mm": 14.451286743481955,
+          "best_of_samples_error_mm": 8.110364558696746
+        },
+        "rectangle/demonstration/fine": {
+          "states": 115,
+          "flow_loss": 0.9814217686653137,
+          "modal_error_mm": 10.594976342113121,
+          "best_of_samples_error_mm": 7.024409437276747
+        },
+        "rectangle/on-policy/coarse": {
+          "states": 36,
+          "flow_loss": 0.2932951748371124,
+          "modal_error_mm": 13.941430177953508,
+          "best_of_samples_error_mm": 8.821745624144873
+        },
+        "rectangle/on-policy/fine": {
+          "states": 39,
+          "flow_loss": 1.0757910013198853,
+          "modal_error_mm": 18.899994807365612,
+          "best_of_samples_error_mm": 12.719985438654057
+        },
+        "rectangle/full-random/coarse": {
+          "states": 234,
+          "flow_loss": 0.28604385256767273,
+          "modal_error_mm": 18.05803794305549,
+          "best_of_samples_error_mm": 10.484881133095831
+        },
+        "rectangle/full-random/fine": {
+          "states": 202,
+          "flow_loss": 0.8127012848854065,
+          "modal_error_mm": 11.90488610608448,
+          "best_of_samples_error_mm": 7.567728352908156
+        },
+        "square/demonstration/coarse": {
+          "states": 61,
+          "flow_loss": 0.24780325591564178,
+          "modal_error_mm": 14.441040918475291,
+          "best_of_samples_error_mm": 8.261346897140879
+        },
+        "square/demonstration/fine": {
+          "states": 72,
+          "flow_loss": 0.56239253282547,
+          "modal_error_mm": 10.041734501719475,
+          "best_of_samples_error_mm": 6.837149421477483
+        },
+        "square/on-policy/coarse": {
+          "states": 28,
+          "flow_loss": 0.22602622210979462,
+          "modal_error_mm": 12.076853701046534,
+          "best_of_samples_error_mm": 6.8000868771757395
+        },
+        "square/on-policy/fine": {
+          "states": 74,
+          "flow_loss": 1.1907601356506348,
+          "modal_error_mm": 14.83391062281019,
+          "best_of_samples_error_mm": 10.358881597835067
+        },
+        "square/full-random/coarse": {
+          "states": 131,
+          "flow_loss": 0.26861828565597534,
+          "modal_error_mm": 14.961445660081528,
+          "best_of_samples_error_mm": 8.04135637974921
+        },
+        "square/full-random/fine": {
+          "states": 55,
+          "flow_loss": 0.3801261782646179,
+          "modal_error_mm": 7.8053926706314085,
+          "best_of_samples_error_mm": 3.3215967759490015
+        },
+        "triangle/demonstration/coarse": {
+          "states": 125,
+          "flow_loss": 0.31463873386383057,
+          "modal_error_mm": 18.206660120010376,
+          "best_of_samples_error_mm": 11.556230958938599
+        },
+        "triangle/demonstration/fine": {
+          "states": 134,
+          "flow_loss": 0.617066502571106,
+          "modal_error_mm": 10.255951589223608,
+          "best_of_samples_error_mm": 6.618118736670533
+        },
+        "triangle/on-policy/coarse": {
+          "states": 64,
+          "flow_loss": 0.4859485924243927,
+          "modal_error_mm": 22.04478371143341,
+          "best_of_samples_error_mm": 14.552413955330849
+        },
+        "triangle/on-policy/fine": {
+          "states": 83,
+          "flow_loss": 1.0893067121505737,
+          "modal_error_mm": 14.404423613146127,
+          "best_of_samples_error_mm": 9.92001838874386
+        },
+        "triangle/full-random/coarse": {
+          "states": 256,
+          "flow_loss": 0.4390624761581421,
+          "modal_error_mm": 20.836635252228007,
+          "best_of_samples_error_mm": 12.412001428427175
+        },
+        "triangle/full-random/fine": {
+          "states": 256,
+          "flow_loss": 0.9764556884765625,
+          "modal_error_mm": 15.677324802731164,
+          "best_of_samples_error_mm": 10.270199618011247
+        },
+        "pentagon/demonstration/coarse": {
+          "states": 136,
+          "flow_loss": 0.366862028837204,
+          "modal_error_mm": 17.563768747974844,
+          "best_of_samples_error_mm": 10.049478644833846
+        },
+        "pentagon/demonstration/fine": {
+          "states": 77,
+          "flow_loss": 0.7826333045959473,
+          "modal_error_mm": 10.533997080929868,
+          "best_of_samples_error_mm": 7.26129960771892
+        },
+        "pentagon/on-policy/coarse": {
+          "states": 59,
+          "flow_loss": 0.42639464139938354,
+          "modal_error_mm": 19.587912414033536,
+          "best_of_samples_error_mm": 12.1986547910561
+        },
+        "pentagon/on-policy/fine": {
+          "states": 10,
+          "flow_loss": 0.4706147015094757,
+          "modal_error_mm": 13.355192255973815,
+          "best_of_samples_error_mm": 9.024240924417972
+        },
+        "pentagon/full-random/coarse": {
+          "states": 192,
+          "flow_loss": 0.3802250623703003,
+          "modal_error_mm": 18.844210446501773,
+          "best_of_samples_error_mm": 11.186586968290309
+        },
+        "pentagon/full-random/fine": {
+          "states": 119,
+          "flow_loss": 0.5747728943824768,
+          "modal_error_mm": 13.161247451640978,
+          "best_of_samples_error_mm": 9.058313409226532
+        }
+      },
+      "selection_mm": 16.084169571989733,
+      "coarse_modal_mm": 17.22317356006755,
+      "fine_modal_mm": 12.815850429653594,
+      "scope": "offline distance to teacher prefix on held-out episodes; not closed-loop success"
+    },
+    "G-bystander-r6b": {
+      "step": 13000,
+      "bystander_modal_mm": 18.548144578933716,
+      "bystander_best_mm": 11.380836599622853,
+      "bystander_states": 256,
+      "cells": {
+        "T/demonstration/coarse": {
+          "states": 256,
+          "flow_loss": 0.29088181257247925,
+          "modal_error_mm": 15.601880747824907,
+          "best_of_samples_error_mm": 8.123891213908792
+        },
+        "T/demonstration/fine": {
+          "states": 256,
+          "flow_loss": 0.4416007697582245,
+          "modal_error_mm": 10.45624944352312,
+          "best_of_samples_error_mm": 5.371349209919572
+        },
+        "T/on-policy/coarse": {
+          "states": 126,
+          "flow_loss": 0.33421093225479126,
+          "modal_error_mm": 16.443003219271464,
+          "best_of_samples_error_mm": 9.884544775599526
+        },
+        "T/on-policy/fine": {
+          "states": 182,
+          "flow_loss": 0.7440999746322632,
+          "modal_error_mm": 14.38112763511938,
+          "best_of_samples_error_mm": 8.56935554998671
+        },
+        "T/full-random/coarse": {
+          "states": 177,
+          "flow_loss": 0.36875662207603455,
+          "modal_error_mm": 21.377538305217936,
+          "best_of_samples_error_mm": 11.667686110162466
+        },
+        "T/full-random/fine": {
+          "states": 156,
+          "flow_loss": 0.5049995183944702,
+          "modal_error_mm": 10.062478682551628,
+          "best_of_samples_error_mm": 5.732242448541981
+        },
+        "L/demonstration/coarse": {
+          "states": 143,
+          "flow_loss": 0.4002062976360321,
+          "modal_error_mm": 17.703845376734968,
+          "best_of_samples_error_mm": 10.85877432606437
+        },
+        "L/demonstration/fine": {
+          "states": 111,
+          "flow_loss": 0.5636183619499207,
+          "modal_error_mm": 9.647763827362576,
+          "best_of_samples_error_mm": 6.088707669495462
+        },
+        "L/on-policy/coarse": {
+          "states": 58,
+          "flow_loss": 0.3351859152317047,
+          "modal_error_mm": 18.380727480197773,
+          "best_of_samples_error_mm": 12.301345849859304
+        },
+        "L/on-policy/fine": {
+          "states": 74,
+          "flow_loss": 1.4512596130371094,
+          "modal_error_mm": 14.61440916027169,
+          "best_of_samples_error_mm": 10.471067706072652
+        },
+        "L/full-random/coarse": {
+          "states": 189,
+          "flow_loss": 0.3604125380516052,
+          "modal_error_mm": 19.52215368028671,
+          "best_of_samples_error_mm": 12.166141608404734
+        },
+        "L/full-random/fine": {
+          "states": 204,
+          "flow_loss": 1.0724958181381226,
+          "modal_error_mm": 14.288274785175043,
+          "best_of_samples_error_mm": 9.62297016659788
+        },
+        "cross/demonstration/coarse": {
+          "states": 61,
+          "flow_loss": 0.26207301020622253,
+          "modal_error_mm": 15.323040100394703,
+          "best_of_samples_error_mm": 7.767860681307121
+        },
+        "cross/demonstration/fine": {
+          "states": 119,
+          "flow_loss": 0.5983553528785706,
+          "modal_error_mm": 11.94865102646481,
+          "best_of_samples_error_mm": 6.919869296064897
+        },
+        "cross/on-policy/coarse": {
+          "states": 34,
+          "flow_loss": 0.2566874623298645,
+          "modal_error_mm": 14.048421200583963,
+          "best_of_samples_error_mm": 8.501968657269197
+        },
+        "cross/on-policy/fine": {
+          "states": 66,
+          "flow_loss": 0.7635611891746521,
+          "modal_error_mm": 19.894442381506618,
+          "best_of_samples_error_mm": 12.367686311178135
+        },
+        "cross/full-random/coarse": {
+          "states": 244,
+          "flow_loss": 0.29229801893234253,
+          "modal_error_mm": 18.085488927657487,
+          "best_of_samples_error_mm": 9.576580696174355
+        },
+        "cross/full-random/fine": {
+          "states": 256,
+          "flow_loss": 0.6495647430419922,
+          "modal_error_mm": 13.899571361136623,
+          "best_of_samples_error_mm": 8.144638575904537
+        },
+        "rectangle/demonstration/coarse": {
+          "states": 75,
+          "flow_loss": 0.26392990350723267,
+          "modal_error_mm": 13.459163805643717,
+          "best_of_samples_error_mm": 7.627701093355815
+        },
+        "rectangle/demonstration/fine": {
+          "states": 115,
+          "flow_loss": 0.9715192914009094,
+          "modal_error_mm": 11.287136964953463,
+          "best_of_samples_error_mm": 6.986503724008799
+        },
+        "rectangle/on-policy/coarse": {
+          "states": 36,
+          "flow_loss": 0.30482304096221924,
+          "modal_error_mm": 13.348115464051565,
+          "best_of_samples_error_mm": 8.804207656118605
+        },
+        "rectangle/on-policy/fine": {
+          "states": 39,
+          "flow_loss": 1.06333589553833,
+          "modal_error_mm": 17.26268593966961,
+          "best_of_samples_error_mm": 12.53456700211152
+        },
+        "rectangle/full-random/coarse": {
+          "states": 234,
+          "flow_loss": 0.31269046664237976,
+          "modal_error_mm": 18.019014774224697,
+          "best_of_samples_error_mm": 10.408793358211843
+        },
+        "rectangle/full-random/fine": {
+          "states": 202,
+          "flow_loss": 0.8307986259460449,
+          "modal_error_mm": 12.067377907731155,
+          "best_of_samples_error_mm": 7.416186863279874
+        },
+        "square/demonstration/coarse": {
+          "states": 61,
+          "flow_loss": 0.25354358553886414,
+          "modal_error_mm": 14.831141335065247,
+          "best_of_samples_error_mm": 8.204517667410803
+        },
+        "square/demonstration/fine": {
+          "states": 72,
+          "flow_loss": 0.5617023706436157,
+          "modal_error_mm": 10.059257606251371,
+          "best_of_samples_error_mm": 6.908701445493433
+        },
+        "square/on-policy/coarse": {
+          "states": 28,
+          "flow_loss": 0.2278711050748825,
+          "modal_error_mm": 11.822464976991926,
+          "best_of_samples_error_mm": 6.9092983348029
+        },
+        "square/on-policy/fine": {
+          "states": 74,
+          "flow_loss": 1.1943964958190918,
+          "modal_error_mm": 14.88113463347828,
+          "best_of_samples_error_mm": 9.7701858063606
+        },
+        "square/full-random/coarse": {
+          "states": 131,
+          "flow_loss": 0.26708245277404785,
+          "modal_error_mm": 15.214942075824009,
+          "best_of_samples_error_mm": 8.163850518583342
+        },
+        "square/full-random/fine": {
+          "states": 55,
+          "flow_loss": 0.391361802816391,
+          "modal_error_mm": 6.8836829548532315,
+          "best_of_samples_error_mm": 3.6381871356205506
+        },
+        "triangle/demonstration/coarse": {
+          "states": 125,
+          "flow_loss": 0.3364458680152893,
+          "modal_error_mm": 18.48618640136719,
+          "best_of_samples_error_mm": 11.190738611221313
+        },
+        "triangle/demonstration/fine": {
+          "states": 134,
+          "flow_loss": 0.5918829441070557,
+          "modal_error_mm": 10.049758319590074,
+          "best_of_samples_error_mm": 6.651598594415543
+        },
+        "triangle/on-policy/coarse": {
+          "states": 64,
+          "flow_loss": 0.4781985282897949,
+          "modal_error_mm": 20.782383229583502,
+          "best_of_samples_error_mm": 14.371064484119415
+        },
+        "triangle/on-policy/fine": {
+          "states": 83,
+          "flow_loss": 1.1560707092285156,
+          "modal_error_mm": 14.72494671035962,
+          "best_of_samples_error_mm": 10.286871290709598
+        },
+        "triangle/full-random/coarse": {
+          "states": 256,
+          "flow_loss": 0.47189074754714966,
+          "modal_error_mm": 20.76331595191732,
+          "best_of_samples_error_mm": 12.7026421232149
+        },
+        "triangle/full-random/fine": {
+          "states": 256,
+          "flow_loss": 0.99181067943573,
+          "modal_error_mm": 15.558071549690794,
+          "best_of_samples_error_mm": 10.416350011422765
+        },
+        "pentagon/demonstration/coarse": {
+          "states": 136,
+          "flow_loss": 0.3826960325241089,
+          "modal_error_mm": 17.677918456933078,
+          "best_of_samples_error_mm": 10.197246952091946
+        },
+        "pentagon/demonstration/fine": {
+          "states": 77,
+          "flow_loss": 0.7911412119865417,
+          "modal_error_mm": 10.688003098809874,
+          "best_of_samples_error_mm": 7.351176066445066
+        },
+        "pentagon/on-policy/coarse": {
+          "states": 59,
+          "flow_loss": 0.4773264229297638,
+          "modal_error_mm": 20.7057247848834,
+          "best_of_samples_error_mm": 12.34411877090648
+        },
+        "pentagon/on-policy/fine": {
+          "states": 10,
+          "flow_loss": 0.4426231384277344,
+          "modal_error_mm": 12.874205300211907,
+          "best_of_samples_error_mm": 8.959891572594643
+        },
+        "pentagon/full-random/coarse": {
+          "states": 192,
+          "flow_loss": 0.38978421688079834,
+          "modal_error_mm": 18.991003413995106,
+          "best_of_samples_error_mm": 11.120609160512686
+        },
+        "pentagon/full-random/fine": {
+          "states": 119,
+          "flow_loss": 0.5580559968948364,
+          "modal_error_mm": 12.7098648717173,
+          "best_of_samples_error_mm": 8.760475829838454
+        }
+      },
+      "selection_mm": 15.937850121046619,
+      "coarse_modal_mm": 17.170832081364317,
+      "fine_modal_mm": 12.773290198115628,
+      "scope": "offline distance to teacher prefix on held-out episodes; not closed-loop success"
+    }
+  }
+}
